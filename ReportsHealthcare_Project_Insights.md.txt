@@ -1,0 +1,160 @@
+# Healthcare Data Analytics – Project Report
+
+## 1. Project Overview
+
+The Healthcare Data Analytics project focuses on analyzing patient records to identify patterns in hospital admissions, medical conditions, billing amounts, hospital performance, and patient test results.
+
+The objective is to transform raw healthcare data into meaningful insights that can help understand healthcare operations and patient-related trends.
+
+## 2. Project Objectives
+
+- Analyze patient admission patterns.
+- Understand billing distribution across medical conditions.
+- Compare hospital performance using patient volume and billing metrics.
+- Analyze patient length of stay.
+- Identify trends in abnormal test results.
+- Perform data cleaning and validation to improve data quality.
+
+## 3. Dataset Description
+
+The dataset contains healthcare records with information about patients, admissions, hospitals, insurance providers, billing, medications, and test results.
+
+| Dataset Information | Details |
+|---|---|
+| Original Dataset Rows | 55,500 |
+| Final Cleaned Rows | 54,966 |
+| Final Columns | 17 |
+| Missing Values | 0 |
+| Duplicate Rows | 0 |
+
+## 4. Tools and Technologies
+
+- **Python:** Main programming language.
+- **Pandas:** Data manipulation and analysis.
+- **NumPy:** Numerical operations.
+- **Matplotlib:** Data visualization.
+- **Jupyter Notebook:** Development and analysis environment.
+- **Excel:** Dataset inspection and handling.
+- **GitHub:** Project version control and portfolio presentation.
+
+## 5. Data Cleaning and Preparation
+
+The following data preparation activities were performed:
+
+- Inspected dataset structure and data types.
+- Checked missing values and duplicate records.
+- Converted admission and discharge columns into datetime format.
+- Handled negative billing values.
+- Created a new `Length_of_stay` feature using admission and discharge dates.
+- Prepared data for further analysis.
+
+## 6. Exploratory Data Analysis and Key Findings
+
+### 6.1 Patient Admission Analysis
+
+- Elective admissions recorded 18,473 patients.
+- Urgent admissions recorded 18,391 patients.
+- Emergency admissions recorded 18,102 patients.
+- Elective admissions had the highest patient count.
+
+### 6.2 Medical Condition vs Billing
+
+Average billing by medical condition:
+
+| Medical Condition | Average Billing |
+|---|---:|
+| Obesity | 25,858.56 |
+| Diabetes | 25,713.98 |
+| Asthma | 25,685.11 |
+| Hypertension | 25,559.81 |
+| Arthritis | 25,542.90 |
+| Cancer | 25,206.63 |
+
+**Key Finding:** Obesity recorded the highest average billing, while Cancer recorded the lowest average billing.
+
+### 6.3 Hospital Performance Analysis
+
+The top 10 hospitals were compared using patient count, average billing, and average length of stay.
+
+Key findings:
+- LLC Smith recorded the highest patient count among the selected top 10 hospitals (44).
+- Johnson PLC recorded the highest average billing among these 10 hospitals (29,229.12).
+- Smith PLC recorded the highest average stay among these 10 hospitals (17.64 days).
+
+### 6.4 Abnormal Test Results Analysis
+
+| Medical Condition | Abnormal Results (%) |
+|---|---:|
+| Arthritis | 34.24% |
+| Diabetes | 33.97% |
+| Obesity | 33.94% |
+| Cancer | 33.80% |
+| Asthma | 32.77% |
+| Hypertension | 32.53% |
+
+**Key Finding:** Arthritis had the highest percentage of abnormal test results (34.24%), while Hypertension had the lowest (32.53%).
+
+### 6.5 Length of Stay Analysis
+
+Average length of stay by admission type:
+
+| Admission Type | Average Stay | Median Stay |
+|---|---:|---:|
+| Elective | 15.51 days | 15 days |
+| Emergency | 15.58 days | 16 days |
+| Urgent | 15.40 days | 15 days |
+
+**Key Finding:** Emergency patients had the highest average length of stay.
+
+### 6.6 Admission Type vs Billing
+
+| Admission Type | Average Billing |
+|---|---:|
+| Elective | 25,663.11 |
+| Urgent | 25,568.39 |
+| Emergency | 25,551.12 |
+
+**Key Finding:** Elective admissions had the highest average billing among the three admission types.
+
+### 6.7 Monthly Emergency Admission Trend
+
+A year-month based analysis was performed to understand how emergency admissions changed over time. A line chart was used to visualize the monthly trend.
+
+## 7. Data Validation Results
+
+The final cleaned dataset was checked for important data quality issues.
+
+| Validation Check | Result |
+|---|---:|
+| Missing Values | 0 |
+| Duplicate Rows | 0 |
+| Negative Billing Amounts | 0 |
+| Invalid Age Values | 0 |
+| Missing Admission Dates | 0 |
+| Missing Discharge Dates | 0 |
+| Negative Length of Stay | 0 |
+
+**Final Dataset Shape:** 54,966 rows × 17 columns.
+
+## 8. Conclusion
+
+This project demonstrates how Python-based data analytics can be used to explore healthcare records and identify meaningful patterns in patient admissions, billing, hospital performance, and test results.
+
+Through data cleaning, feature engineering, exploratory data analysis, and visualization, the project converts raw data into structured insights.
+
+The analysis helped develop practical skills in data preprocessing, aggregation, statistical analysis, and communicating findings through data.
+
+## 9. Future Scope
+
+- Develop an interactive healthcare dashboard.
+- Perform deeper time-series analysis of patient admissions.
+- Explore predictive analytics for patient admission trends.
+- Compare hospital operations using additional performance indicators.
+- Build more advanced visualizations for healthcare reporting.
+
+---
+
+**Project Category:** Data Analytics  
+**Author:** Ritik Jain  
+**Tools:** Python, Pandas, NumPy, Matplotlib, Jupyter Notebook, Excel  
+**Repository:** Healthcare Data Analytics Dashboard
