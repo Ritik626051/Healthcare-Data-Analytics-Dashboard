@@ -87,13 +87,15 @@ Add the actual tools and technologies used to develop this dashboard here.
 
 
 
+## Dashboard Preview
+
 ### Dashboard Overview
 
-![Healthcare Dashboard Overview](screenshot.png)
+![Healthcare Dashboard Overview](dashboard-overview.png)
 
-### Dashboard KPI Section
+### Full Dashboard
 
-![Healthcare Dashboard KPI](screenshot_top.png)
+![Healthcare Dashboard Full](dashboard-full.png)
 
 ##  Author
 Ritik Jain
