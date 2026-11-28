@@ -85,14 +85,15 @@ The dashboard uses a verified patient dataset with the following record counts:
 
 Add the actual tools and technologies used to develop this dashboard here.
 
-## Dashboard Preview
+
 
 ### Dashboard Overview
-![Healthcare Dashboard Overview](Screenshots/screenshot.png)
+
+![Healthcare Dashboard Overview](screenshot.png)
 
 ### Dashboard KPI Section
-![Healthcare Dashboard KPI](Screenshots/screenshot_top.png)
 
+![Healthcare Dashboard KPI](screenshot_top.png)
 
 ##  Author
 Ritik Jain
