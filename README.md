@@ -49,7 +49,7 @@ The objective is to transform raw healthcare data into meaningful insights that 
 
 ### Dashboard Overview
 
-![Dashboard Overview](Screenshots/dashboard-overview.png)
+![Dashboard Overview](Screenshots/dashboard-overview.png.png)
 
 ### Full Dashboard
 
